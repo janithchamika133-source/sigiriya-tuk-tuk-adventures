@@ -1,125 +1,104 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sigiriya Tuk Tuk Adventures | Explore Sri Lanka Like a Local</title>
-<meta name="description" content="Explore Sigiriya, Pidurangala and beautiful Sri Lankan villages with a local tuk tuk driver. Book your Sigiriya tuk tuk adventure on WhatsApp.">
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f8f6ef;color:#24352b;line-height:1.6}
-header{background:#173c2c;color:white;padding:28px 18px;text-align:center}
-header h1{font-size:30px;margin:0}
-header p{margin:8px 0;color:#e4d8a8}
-nav{background:#244c37;text-align:center;padding:12px}
-nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
-.hero{padding:65px 20px;text-align:center;background:linear-gradient(135deg,#234b36,#8a9b55);color:white}
-.hero h2{font-size:34px;line-height:1.2}
-.hero p{font-size:18px}
-.btn{display:inline-block;background:#e6b94f;color:#172b20;padding:13px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin:8px}
-section{padding:35px 18px;max-width:900px;margin:auto}
-h2{text-align:center;color:#214b35}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card{background:white;padding:18px;border-radius:12px;box-shadow:0 3px 12px #0001}
-.price{font-size:20px;color:#267044;font-weight:bold}
-.note{font-size:13px;color:#666}
-footer{background:#173c2c;color:white;text-align:center;padding:25px}
-footer a{color:#f4d77d}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10251d">
+  <meta name="description" content="Explore Sigiriya, Pidurangala and the heart of Sri Lanka with Sigiriya Tuk Tuk Adventures. Local tuk-tuk tours from Kimbissa.">
+  <title>Sigiriya Tuk Tuk Adventures | Explore Sri Lanka Like a Local</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#10251d;--green:#1c4936;--leaf:#b7d48a;--gold:#e4b85d;--cream:#f7f5ef;--ink:#17231d;--muted:#68736c;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cream)}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:var(--forest);color:#e7eee8;font-size:13px;padding:10px 0}.topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.topbar a{color:var(--leaf)}
+    header{position:absolute;z-index:5;top:39px;left:0;width:100%;color:white}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.2px}.brand-mark{width:43px;height:43px;border:1px solid #ffffff70;border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:21px}.brand small{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d7e0d8;margin-top:3px}.navlinks{display:flex;align-items:center;gap:29px;font-size:14px}.navlinks a:not(.nav-cta){color:#f0f3ef}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#18241c;padding:13px 20px;border-radius:5px;font-weight:700;font-size:14px;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.menu-btn{display:none;background:transparent;border:1px solid #ffffff80;color:white;border-radius:4px;padding:9px 12px;font-size:20px}
+    .hero{min-height:740px;height:min(850px,94vh);position:relative;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(8,25,18,.82) 0%,rgba(8,25,18,.53) 46%,rgba(8,25,18,.12) 100%),url("assets/sigiriya-tuk-tuk-hero.jpg") center 54%/cover no-repeat}.hero:after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(transparent,var(--cream))}.hero-content{position:relative;z-index:1;padding-top:85px;max-width:690px}.eyebrow{color:var(--leaf);font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(46px,6.4vw,78px);line-height:1.06;margin:20px 0 20px;letter-spacing:-1.5px}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{font-size:17px;line-height:1.8;color:#e4e9e4;max-width:530px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffffa8;color:white;padding:13px 20px;border-radius:5px;font-weight:600;font-size:14px}.hero-note{margin-top:35px;color:#e0e9df;font-size:13px;display:flex;gap:18px;flex-wrap:wrap}.hero-note span:before{content:"✦";color:var(--gold);margin-right:8px}
+    .intro{padding:62px 0 82px}.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}.section-kicker{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#6a845e;font-weight:700}.intro h2,.section-head h2,.about-copy h2{font-family:"Playfair Display",serif;font-size:clamp(34px,4vw,48px);line-height:1.15;margin:13px 0 18px;color:var(--forest)}.intro p,.about-copy p{color:var(--muted);line-height:1.85;margin:0}.fact-box{background:var(--forest);color:white;border-radius:9px;padding:28px 30px;display:grid;grid-template-columns:1fr 1fr;gap:25px}.fact strong{font-family:"Playfair Display",serif;font-size:31px;color:var(--gold);display:block}.fact span{font-size:12px;color:#d4dfd6}
+    .tours{background:#edf0e8;padding:90px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head p{color:var(--muted);line-height:1.7}.tour-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.tour-card{background:white;border-radius:8px;padding:25px 22px;box-shadow:0 8px 30px #203b2910;display:flex;flex-direction:column;min-height:280px;border:1px solid #e6e9e1}.tour-card.featured{border-top:4px solid var(--gold)}.tour-icon{font-size:25px;margin-bottom:20px}.tour-card h3{font-family:"Playfair Display",serif;font-size:21px;margin:0 0 10px;color:var(--forest)}.tour-card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 22px;flex:1}.price{font-size:24px;font-weight:700;color:var(--green)}.price small{font-size:11px;color:var(--muted);font-weight:500}.tour-card a{font-size:13px;font-weight:700;color:#547348;margin-top:16px}
+    .about{padding:95px 0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}.about-photo{position:relative}.about-photo img{width:100%;height:420px;object-fit:cover;border-radius:8px}.photo-caption{position:absolute;right:-18px;bottom:22px;background:var(--gold);padding:17px 21px;border-radius:5px;font-weight:700;color:var(--forest);font-size:13px}.about-copy p{margin-bottom:17px}.checks{list-style:none;padding:0;margin:24px 0;display:grid;gap:12px}.checks li{font-size:14px;color:#425248}.checks li:before{content:"✓";color:#668c53;font-weight:800;margin-right:10px}
+    .experience{background:var(--forest);color:white;padding:78px 0}.experience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center}.experience .big{font-family:"Playfair Display",serif;color:var(--gold);font-size:37px}.experience h3{margin:8px 0;font-size:16px}.experience p{font-size:13px;line-height:1.7;color:#c5d1c8;margin:0}
+    .contact{padding:90px 0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:start}.contact-copy p{color:var(--muted);line-height:1.8}.contact-details{display:grid;gap:17px;margin-top:27px}.detail{display:flex;gap:14px;align-items:flex-start}.detail b{display:block;font-size:14px;margin-bottom:4px}.detail span{font-size:13px;color:var(--muted)}.booking-panel{background:white;padding:30px;border-radius:9px;box-shadow:0 12px 40px #1b35200d}.booking-panel h3{font-family:"Playfair Display",serif;color:var(--forest);font-size:25px;margin:0 0 8px}.booking-panel p{font-size:13px;color:var(--muted);line-height:1.6}.field{margin-top:15px}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #dce2d9;border-radius:4px;font:inherit;font-size:14px;background:#fcfcfa}.field textarea{min-height:85px;resize:vertical}.booking-panel .btn{width:100%;border:0;margin-top:19px;cursor:pointer}
+    footer{background:#0b1b14;color:#dce6dd;padding:34px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font-weight:700}.footer-brand small{display:block;color:#9bad9e;font-size:11px;font-weight:400;margin-top:5px}.footer-links{display:flex;gap:20px;font-size:12px;color:#c0cec3}.copyright{font-size:11px;color:#8ea093;margin-top:22px;border-top:1px solid #ffffff18;padding-top:18px}
+    @media(max-width:900px){.tour-grid{grid-template-columns:repeat(2,1fr)}.intro-grid,.about-grid,.contact-grid{gap:38px}.navlinks{gap:16px}.hero{min-height:680px}}
+    @media(max-width:680px){.container{width:min(100% - 32px,560px)}.topbar .container{justify-content:center;text-align:center}.nav{height:70px}.navlinks{display:none;position:absolute;top:70px;left:16px;right:16px;background:#10251d;padding:20px;border-radius:7px;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:7px}.menu-btn{display:block}header{top:42px}.hero{height:780px;min-height:680px;background-position:60% center}.hero-content{padding-top:100px}.hero h1{font-size:49px}.hero p{font-size:15px}.intro,.about,.contact{padding:65px 0}.intro-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.fact-box{padding:23px}.tour-grid{grid-template-columns:1fr}.tour-card{min-height:235px}.about-photo img{height:310px}.photo-caption{right:10px}.experience-grid{grid-template-columns:1fr;gap:30px}.section-head{margin-bottom:30px}.booking-panel{padding:23px}}
+  </style>
 </head>
 <body>
+  <div class="topbar"><div class="container"><span>Based in Kimbissa, near Sigiriya, Sri Lanka</span><span>WhatsApp: <a href="https://wa.me/94712694705">+94 71 269 4705</a></span></div></div>
+  <header><div class="container nav">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span><span>Sigiriya Tuk Tuk Adventures<small>Explore Sri Lanka Like a Local</small></span></a>
+    <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#tours">Our Tours</a><a href="#about">About</a><a href="#contact">Contact</a><a class="nav-cta" href="#contact">Book a Ride</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-content">
+      <div class="eyebrow">Discover the heart of Sri Lanka</div>
+      <h1>See Sigiriya.<br><em>Feel the journey.</em></h1>
+      <p>Discover ancient wonders, village life and unforgettable views with a friendly local tuk-tuk ride. Your Sigiriya adventure starts here.</p>
+      <div class="hero-actions"><a class="btn" href="#tours">Explore Our Tours&nbsp; ↗</a><a class="btn-outline" href="https://wa.me/94712694705?text=Hello%20Sigiriya%20Tuk%20Tuk%20Adventures!%20I%27d%20like%20to%20plan%20a%20tour.">Chat on WhatsApp</a></div>
+      <div class="hero-note"><span>Local experience</span><span>Private tuk-tuk rides</span><span>Up to 3 passengers</span></div>
+    </div></div></section>
 
-<header>
-<h1>Sigiriya Tuk Tuk Adventures</h1>
-<p>Explore Sri Lanka Like a Local</p>
-</header>
+    <section class="intro"><div class="container intro-grid">
+      <div><div class="section-kicker">A little more than a ride</div><h2>Take the scenic route. Make a real connection.</h2><p>Travel at your own pace and explore the amazing places around Sigiriya with a local touch. From iconic rock views to peaceful village roads, enjoy a relaxed journey and warm Sri Lankan hospitality.</p></div>
+      <div class="fact-box"><div class="fact"><strong>3</strong><span>Passenger capacity</span></div><div class="fact"><strong>Local</strong><span>Knowledge & hospitality</span></div><div class="fact"><strong>Kimbissa</strong><span>Convenient pickup point</span></div><div class="fact"><strong>Your pace</strong><span>Private tour experience</span></div></div>
+    </div></section>
 
-<nav>
-<a href="#tours">Tours</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
+    <section class="tours" id="tours"><div class="container">
+      <div class="section-head"><div class="section-kicker">Choose your adventure</div><h2>Explore Sigiriya with us</h2><p>Choose a favourite, or message us and we'll help plan a route that fits your day.</p></div>
+      <div class="tour-grid">
+        <article class="tour-card featured"><div class="tour-icon">🏛️</div><h3>Sigiriya Rock</h3><p>Enjoy a tuk-tuk ride to the world-famous Sigiriya Lion Rock area.</p><div class="price">LKR 4,000 <small>/ ride</small></div><a href="#contact" data-tour="Sigiriya Rock">Enquire about this tour ↗</a></article>
+        <article class="tour-card"><div class="tour-icon">🌄</div><h3>Pidurangala</h3><p>Head towards the famous viewpoint with beautiful views of Sigiriya Rock.</p><div class="price">LKR 2,500 <small>/ ride</small></div><a href="#contact" data-tour="Pidurangala">Enquire about this tour ↗</a></article>
+        <article class="tour-card"><div class="tour-icon">🌿</div><h3>Rock & Viewpoint</h3><p>Combine the Sigiriya Rock and Pidurangala areas in one convenient outing.</p><div class="price">LKR 6,500 <small>/ ride</small></div><a href="#contact" data-tour="Sigiriya Rock + Pidurangala">Enquire about this tour ↗</a></article>
+        <article class="tour-card"><div class="tour-icon">☀️</div><h3>Full-Day Highlights</h3><p>Spend the day discovering highlights around the Sigiriya area. Ask us to plan your route.</p><div class="price">LKR 15,000 <small>/ day</small></div><a href="#contact" data-tour="Full-Day Highlights">Enquire about this tour ↗</a></article>
+      </div>
+      <p style="text-align:center;color:#68736c;font-size:12px;margin:25px 0 0">Tour prices are for tuk-tuk transport. Entrance tickets, meals and activity fees are not included.</p>
+    </div></section>
 
-<div class="hero">
-<h2>Discover the Beauty of Sigiriya</h2>
-<p>Local tuk tuk rides • Beautiful views • Friendly service</p>
-<p>Explore Sigiriya with a local driver!</p>
-<a class="btn" href="https://wa.me/94712694705?text=Hello%2C%20I%20want%20to%20book%20a%20tuk%20tuk%20tour%20in%20Sigiriya.">Book on WhatsApp</a>
-</div>
+    <section class="about" id="about"><div class="container about-grid">
+      <div class="about-photo"><img src="assets/sigiriya-tuk-tuk-hero.jpg" alt="Green and black tuk-tuk ready for a scenic ride near Sigiriya"><div class="photo-caption">Your local ride in Sigiriya</div></div>
+      <div class="about-copy"><div class="section-kicker">Travel with a local</div><h2>Small rides. Big memories.</h2><p>At Sigiriya Tuk Tuk Adventures, we believe the best way to experience a place is to explore it with someone who knows the area. We offer friendly, convenient tuk-tuk transport from Kimbissa, close to Sigiriya.</p><p>Whether you're visiting for the views, the history or simply the journey, we're here to help make your day easy and memorable.</p><ul class="checks"><li>Pickup point in Kimbissa, near Sigiriya</li><li>Private tuk-tuk rides for up to 3 passengers</li><li>Friendly local service</li><li>Easy booking through WhatsApp</li></ul><a class="btn" href="https://wa.me/94712694705?text=Hello!%20I%27d%20like%20to%20know%20more%20about%20your%20tuk-tuk%20tours.">Meet your local guide&nbsp; ↗</a></div>
+    </div></section>
 
-<section id="tours">
-<h2>Our Tuk Tuk Tours & Prices</h2>
-<div class="cards">
-<div class="card">
-<h3>Sigiriya Rock</h3>
-<p>Explore the famous Sigiriya area.</p>
-<p class="price">LKR 4,000</p>
-</div>
-<div class="card">
-<h3>Pidurangala</h3>
-<p>Visit the beautiful Pidurangala area.</p>
-<p class="price">LKR 2,500</p>
-</div>
-<div class="card">
-<h3>Thalkote Lake</h3>
-<p>Enjoy peaceful lake views.</p>
-<p class="price">LKR 3,000</p>
-</div>
-<div class="card">
-<h3>Kandalama Lake</h3>
-<p>Discover the beautiful Kandalama area.</p>
-<p class="price">LKR 4,000</p>
-</div>
-<div class="card">
-<h3>Dambulla Cave Temple</h3>
-<p>Return tuk tuk trip from Sigiriya.</p>
-<p class="price">LKR 4,500</p>
-</div>
-<div class="card">
-<h3>Sigiriya & Pidurangala</h3>
-<p>Explore two famous destinations.</p>
-<p class="price">LKR 6,500</p>
-</div>
-<div class="card">
-<h3>Sigiriya & Dambulla Day Trip</h3>
-<p>Discover two wonderful destinations.</p>
-<p class="price">LKR 12,000</p>
-</div>
-<div class="card">
-<h3>Full-Day Sigiriya Highlights</h3>
-<p>Enjoy a full day of local exploration (up to 8 hours).</p>
-<p class="price">LKR 15,000</p>
-</div>
-</div>
-<p class="note">Prices are per tuk tuk for up to 3 passengers. Entrance tickets, guides and additional activities are not included unless agreed in advance. Please confirm your route and final price before booking.</p>
-</section>
+    <section class="experience"><div class="container experience-grid">
+      <div><div class="big">01</div><h3>Choose your trip</h3><p>Pick a tour package or tell us what you'd love to see.</p></div>
+      <div><div class="big">02</div><h3>Message us</h3><p>Send your preferred date and details on WhatsApp.</p></div>
+      <div><div class="big">03</div><h3>Enjoy the ride</h3><p>Meet us in Kimbissa and enjoy your Sigiriya adventure.</p></div>
+    </div></section>
 
-<section id="about">
-<h2>Travel With a Local</h2>
-<div class="card">
-<p>Ayubowan! Welcome to Sigiriya Tuk Tuk Adventures.</p>
-<p>Explore the beautiful places around Sigiriya with a friendly local tuk tuk driver. Enjoy flexible trips, local experiences and beautiful Sri Lankan scenery.</p>
-<p><strong>Pickup location:</strong> Sigiriya, Sri Lanka</p>
-<p><strong>Passengers:</strong> Up to 3</p>
-<p><strong>Driver:</strong> Janith Chamika</p>
-</div>
-</section>
-
-<section id="contact">
-<h2>Contact & Book Your Ride</h2>
-<div class="card" style="text-align:center">
-<p>Planning your Sigiriya adventure? Send us a WhatsApp message!</p>
-<p><strong>WhatsApp:</strong> +94 71 269 4705</p>
-<a class="btn" href="https://wa.me/94712694705?text=Hello%2C%20I%20want%20to%20book%20a%20Sigiriya%20tuk%20tuk%20tour.">Message Us on WhatsApp</a>
-</div>
-</section>
-
-<footer>
-<strong>Sigiriya Tuk Tuk Adventures</strong>
-<p>Explore Sri Lanka Like a Local</p>
-<p>Sigiriya, Sri Lanka</p>
-</footer>
-
+    <section class="contact" id="contact"><div class="container contact-grid">
+      <div class="contact-copy"><div class="section-kicker">Let's plan your day</div><h2 class="section-head" style="text-align:left;margin:12px 0 15px">Ready to explore?</h2><p>Tell us when you're visiting and which places you'd like to see. Send a booking enquiry directly to WhatsApp — we'll get back to you to confirm the details.</p>
+        <div class="contact-details"><div class="detail"><span>📍</span><div><b>Pickup location</b><span>Kimbissa, near Sigiriya, Sri Lanka</span></div></div><div class="detail"><span>💬</span><div><b>WhatsApp / Phone</b><span>+94 71 269 4705</span></div></div><div class="detail"><span>🛺</span><div><b>Vehicle capacity</b><span>Up to 3 passengers</span></div></div></div>
+      </div>
+      <form class="booking-panel" id="bookingForm"><h3>Send a booking enquiry</h3><p>Complete these details and continue to WhatsApp to send your request.</p>
+        <div class="field"><label for="guestName">Your name</label><input id="guestName" name="name" placeholder="Your name" required></div>
+        <div class="field"><label for="tour">Choose a tour</label><select id="tour" name="tour"><option>Sigiriya Rock</option><option>Pidurangala</option><option>Sigiriya Rock + Pidurangala</option><option>Full-Day Highlights</option><option>Custom trip</option></select></div>
+        <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date"></div>
+        <div class="field"><label for="people">Passengers</label><select id="people" name="people"><option>1 passenger</option><option>2 passengers</option><option>3 passengers</option></select></div>
+        <div class="field"><label for="notes">Extra details (optional)</label><textarea id="notes" name="notes" placeholder="Pickup time or places you'd like to visit"></textarea></div>
+        <button class="btn" type="submit">Continue to WhatsApp&nbsp; ↗</button>
+      </form>
+    </div></section>
+  </main>
+  <footer><div class="container"><div class="footer-row"><div class="footer-brand">Sigiriya Tuk Tuk Adventures<small>Explore Sri Lanka Like a Local.</small></div><div class="footer-links"><a href="#home">Home</a><a href="#tours">Tours</a><a href="#about">About</a><a href="#contact">Contact</a><a href="https://wa.me/94712694705">WhatsApp</a></div></div><div class="copyright">© <span id="year"></span> Sigiriya Tuk Tuk Adventures. Made with Sri Lankan hospitality.</div></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.querySelectorAll('[data-tour]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('tour').value=a.dataset.tour}));
+    document.getElementById('bookingForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('guestName').value.trim();
+      const tour=document.getElementById('tour').value;
+      const date=document.getElementById('date').value||'Not specified';
+      const people=document.getElementById('people').value;
+      const notes=document.getElementById('notes').value.trim()||'None';
+      const message=`Hello Sigiriya Tuk Tuk Adventures! I'd like to make a booking enquiry.%0A%0AName: ${encodeURIComponent(name)}%0ATour: ${encodeURIComponent(tour)}%0APreferred date: ${encodeURIComponent(date)}%0APassengers: ${encodeURIComponent(people)}%0AExtra details: ${encodeURIComponent(notes)}`;
+      window.open(`https://wa.me/94712694705?text=${message}`,'_blank','noopener');
+    });
+  </script>
 </body>
 </html>
